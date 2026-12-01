@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "selected_hospitals",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "candidate_id": "CAND-11362", "node_id": 11362 }, "geometry": { "type": "Point", "coordinates": [ 70.83715641925312, 29.511348906320883 ] } },
+{ "type": "Feature", "properties": { "candidate_id": "CAND-290808", "node_id": 290808 }, "geometry": { "type": "Point", "coordinates": [ 70.650045471429777, 30.70467791041748 ] } }
+]
+}

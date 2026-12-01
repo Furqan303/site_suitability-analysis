@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "clinics",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "full_id": "n4395758494", "osm_id": "4395758494", "osm_type": "node", "healthcare": "clinic", "mobile": null, "addr:housenumber": null, "operator:type": null, "operator": null, "healthcare:speciality": null, "addr:street": null, "addr:postcode": null, "name:ur": null, "name:en": null, "addr:city": null, "opening_hours": null, "name": "Social Security Dispensary", "amenity": "clinic" }, "geometry": { "type": "Point", "coordinates": [ 71.1662637, 30.0674 ] } },
+{ "type": "Feature", "properties": { "full_id": "n11107950305", "osm_id": "11107950305", "osm_type": "node", "healthcare": "clinic", "mobile": null, "addr:housenumber": null, "operator:type": "private", "operator": "Dermatologit", "healthcare:speciality": "dermatology", "addr:street": "Kacheri Road", "addr:postcode": "32000", "name:ur": null, "name:en": null, "addr:city": "Block 1", "opening_hours": "Mo-Su 09:00-21:00", "name": "Aesthetic Hub", "amenity": "clinic" }, "geometry": { "type": "Point", "coordinates": [ 70.6323187, 30.0530778 ] } }
+]
+}

@@ -1,0 +1,3 @@
+stage,target_minutes,k_new_hospitals,covered_pop,uncovered_pop,covered_pct
+Before,15.0,0,2800252.0,10092213.0,21.72006672114293
+After (MCLP),15.0,2,3977673.0,8914792.0,30.85269574127213
